@@ -2,9 +2,35 @@
 
 Appunti su build, crafting, prezzi e trappole che il Claude di ognuno di noi può leggere.
 
-## Installare: il modo più facile
+**Scegli cosa ti serve, copia il testo nel riquadro, incollalo nel tuo Claude e invia.**
 
-Copia questo testo, incollalo nel tuo Claude e invia. Fa tutto lui, oppure ti guida un clic alla volta.
+- [Sono dal telefono](#1-sono-dal-telefono)
+- [Sono dal computer](#2-sono-dal-computer)
+- [Voglio mandare quello che so io](#3-voglio-mandare-quello-che-so-io)
+
+## 1. Sono dal telefono
+
+Non installi niente. Il testo va incollato ogni volta che apri una chat nuova. Se Claude non apre i link, accendi la ricerca web dal pulsante **+**.
+
+```text
+Aiutami con Path of Exile 2 usando gli appunti di un mio amico. Prima di rispondere apri e leggi questi due:
+https://raw.githubusercontent.com/marcotermine33/poe2-sapere/main/plugins/poe2-sapere/skills/poe2/SKILL.md
+https://raw.githubusercontent.com/marcotermine33/poe2-sapere/main/plugins/poe2-sapere/skills/poe2/references/trappole.md
+
+Poi, quando serve per la mia domanda, leggi anche questi:
+https://raw.githubusercontent.com/marcotermine33/poe2-sapere/main/plugins/poe2-sapere/skills/poe2/references/eviscerate-master-at-arms.md
+https://raw.githubusercontent.com/marcotermine33/poe2-sapere/main/plugins/poe2-sapere/skills/poe2/references/livellare-duelist.md
+https://raw.githubusercontent.com/marcotermine33/poe2-sapere/main/plugins/poe2-sapere/skills/poe2/references/gemling.md
+https://raw.githubusercontent.com/marcotermine33/poe2-sapere/main/plugins/poe2-sapere/skills/poe2/references/crafting.md
+https://raw.githubusercontent.com/marcotermine33/poe2-sapere/main/plugins/poe2-sapere/skills/poe2/references/mercato-e-oro.md
+https://raw.githubusercontent.com/marcotermine33/poe2-sapere/main/plugins/poe2-sapere/skills/poe2/references/sekhemas.md
+
+Parlami in italiano semplice, con passi brevi. Se non riesci ad aprire i link, dimmelo e non inventare. Quando hai letto, scrivi "Appunti letti" e chiedimi cosa mi serve.
+```
+
+## 2. Sono dal computer
+
+Si fa una volta sola. Fa tutto Claude, oppure ti guida un clic alla volta.
 
 ```text
 Voglio aggiungere al mio Claude gli appunti su Path of Exile 2 che un mio amico ha messo su GitHub: https://github.com/marcotermine33/poe2-sapere
@@ -27,23 +53,25 @@ Se non puoi eseguire comandi, guidami tu: un solo passo per messaggio, e aspetta
 Alla fine fammi provare in una nuova chat con: "Che cosa devo controllare prima di comprare una spada per Eviscerate su Path of Exile 2?"
 ```
 
-## Installare a mano
+## 3. Voglio mandare quello che so io
 
-1. Apri https://claude.ai/customize/plugins dal computer.
-2. Scegli **Add > Add marketplace** e scrivi `marcotermine33/poe2-sapere`.
-3. Apri **poe2-sapere** nell'elenco e clicca **Add**.
-4. Se vedi **Sync automatically**, accendilo: così ricevi da solo gli aggiornamenti.
+Incollalo nella chat dove parli di solito del gioco. Serve un account GitHub (gratis). Quello che mandi è pubblico: rileggilo prima. Se non hai GitHub, manda l'elenco a chi ti ha dato questo link.
 
-## Aggiungere qualcosa
+```text
+Voglio condividere con i miei amici quello che sappiamo su Path of Exile 2. Lo mettiamo qui: https://github.com/marcotermine33/poe2-sapere
 
-Di' al tuo Claude: "manda questa cosa al gruppo". Prepara il testo, te lo fa vedere e apre una segnalazione. Serve un account GitHub.
+1. Raccogli tutto quello che abbiamo scoperto sul gioco in questa chat e in quello che ricordi delle altre: build, talenti, gemme, oggetti, crafting, prezzi, boss, errori da non rifare.
+2. Scrivi un elenco. Per ogni cosa metti: il fatto in una o due righe, da dove viene (provato in gioco, guida con link, oppure stima), la data e l'argomento.
+3. Metti solo cose utili a tutti. Togli nomi veri, email, account, quanti soldi ho e i nomi dei venditori. Non inventare: se non sei sicuro, scrivi "non sicuro".
+4. Fammi vedere l'elenco e chiedimi se va bene.
+5. Quando dico sì, scrivilo in un unico blocco da copiare e guidami, un passo alla volta, a incollarlo qui: https://github.com/marcotermine33/poe2-sapere/issues/new?template=novita.md
 
-Puoi farlo anche a mano: **Issues > New issue > Novità sul gioco**.
+Non sono pratico: parlami in italiano semplice.
+```
 
-Le segnalazioni vengono controllate e messe nel file giusto seguendo `MANUTENZIONE.md`. Poi arrivano a tutti.
+Le novità vengono controllate, messe nel file giusto e poi arrivano a tutti.
 
-## Dove sono gli appunti
+## Per chi è curioso
 
-`plugins/poe2-sapere/skills/poe2/`: `SKILL.md` è l'indice, i file sono in `references/`.
-
-Appunti fatti da giocatori, non ufficiali. I prezzi invecchiano in fretta.
+- Gli appunti sono in `plugins/poe2-sapere/skills/poe2/`. Le regole per sistemarli sono in `MANUTENZIONE.md`.
+- Appunti fatti da giocatori, non ufficiali. I prezzi invecchiano in fretta.
