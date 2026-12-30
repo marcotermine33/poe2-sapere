@@ -23,4 +23,5 @@ Esempio cinture (30/12): tetto circa 179 vita. Forza, mana, armatura e caos fann
 - Mostra solo una parte dei risultati, dal meno caro: cercare a fasce di prezzo.
 - Le buone spade spariscono in pochi minuti: preparare sempre due alternative.
 - Id utili: vita `explicit.stat_3299347043`, Forza `explicit.stat_4080418644`, mana `explicit.stat_1050105434`, caos `explicit.stat_2923486259`, fulmine `explicit.stat_1671376347`, armatura `explicit.stat_809229260`, charm slot `implicit.stat_1416292992`, +livelli attacchi `explicit.stat_3035140377`, requisiti ridotti `enchant.stat_3639275092`.
+- Id per i jewel (tutti `explicit.stat_`): danno extra caos `3398787959`, freddo `2505884597`, fulmine `3278136794`, fuoco `3015669065`, fisico `4019237939`; Global Physical `1310194496`, Melee `1002362373`, Sword `83050999`, Attack Damage `2843214518`, Critical Damage Bonus `3556824919`, Rage on Melee Hit `2709367754`, Attack Speed `681332047`. Per cercare la SOMMA di più righe: gruppo "Weighted Sum" con un minimo.
 - Se il sito chiede una verifica anti-bot, la completa la persona, non Claude.
