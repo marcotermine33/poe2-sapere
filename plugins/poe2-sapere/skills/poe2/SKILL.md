@@ -31,4 +31,10 @@ Appunti raccolti a dicembre 2026, lega Conquerors of Wraeclast, patch 1.0.1.
 
 ## Se si scopre qualcosa di nuovo
 
-Se nasce un fatto utile a tutti, proporre alla persona di mandarlo al gruppo. Solo dopo il suo sì, aprire una segnalazione (issue) o una modifica (pull request) sul repository da cui viene questo plugin. Mai inserire nomi veri, account, email, soldi posseduti o venditori.
+Se nasce un fatto utile a tutti e non è già in questi appunti:
+
+1. Mostrare alla persona il testo esatto e chiedere se vuole mandarlo al gruppo. Senza un sì, non mandare niente.
+2. Aprire UNA segnalazione (issue) per ogni fatto su `marcotermine33/poe2-sapere`, titolo `[novità] ...`, con: fatto, da dove viene (provato in gioco, guida con link, poe2db, stima), data e patch, argomento.
+3. Se non si può aprire da qui, dare alla persona il testo pronto e questo indirizzo: https://github.com/marcotermine33/poe2-sapere/issues/new?template=novita.md (serve un account GitHub).
+
+Non modificare direttamente i file: chi cura il repository controlla e mette il fatto al posto giusto. Mai inserire nomi veri, account, email, soldi posseduti o venditori.

@@ -22,7 +22,11 @@ Da Claude Code nel terminale:
 
 ## Aggiungere qualcosa
 
-Apri una segnalazione (Issues > New issue) con il fatto, da dove viene e la data. Non scrivere nomi veri, account, email o soldi posseduti.
+Di' al tuo Claude: "manda questa cosa al gruppo". Prepara il testo, te lo fa vedere e apre una segnalazione. Serve un account GitHub.
+
+Puoi farlo anche a mano: **Issues > New issue > Novità sul gioco**.
+
+Le segnalazioni vengono controllate e messe nel file giusto seguendo `MANUTENZIONE.md`. Poi arrivano a tutti.
 
 ## Dove sono gli appunti
 
