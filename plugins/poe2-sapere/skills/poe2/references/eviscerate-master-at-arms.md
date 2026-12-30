@@ -31,7 +31,14 @@ Guide:
 2. Seconda Greatsword (provato, DPS molto più alto).
 3. Fervour sull'amuleto: +1 Frenzy Charge massima (Concentrated Liquid Fear, Diluted Liquid Guilt, Concentrated Liquid Isolation).
 4. Opiloti's Soul Core of Assault in UNA Greentusk: 50% di una carica in più.
-5. Heart of the Well (gioiello unico) con danno extra come fuoco e Rage: consigliato dalla guida.
+5. Jewel nell'albero, a partire da Heart of the Well: vedi sotto.
+
+## Jewel nell'albero (trade e poe.ninja, 31/12/2026; guadagno non ancora misurato in gioco)
+- **Prima Heart of the Well** (unico, uno solo per personaggio; lo consiglia la guida di FGKorbyn21): cercare due righe "Gain % of Damage as Extra". Somma 22% = 2 Divine, 26% = 3-4, 27% = 4-6; con Attack Speed 5-6.
+- **Poi un Ruby** con Global Physical, Melee, Sword o Attack Damage (somma 21-23%) + Critical Damage Bonus 14-16%: da 2 Chaos. Con in più "Gain 1 Rage on Melee Hit": da 12 Chaos.
+- **Poco guadagno per il prezzo (stima):** Ruby con "increased Effect of Prefixes" (somma 28-35%), 5-15 Divine. Con anche 3-4% Attack Speed partono da 125 Divine.
+- Nessun jewel con % maximum Life e danno insieme trovato sul trade.
+- Un personaggio di livello 100 visto su poe.ninja usa 7 jewel, tra cui Megalomaniac, Prism of Belief e Voices.
 
 ## Problemi e rimedi
 - **Manca mana:** Greater Mind Rune in una spada (provato); Lifetap su Engage; evitare supporti che alzano il costo.
