@@ -1,6 +1,9 @@
 {
   "name": "poe2-amici",
-  "owner": { "name": "marcotermine33" },
+  "description": "Sapere condiviso tra amici su Path of Exile 2",
+  "owner": {
+    "name": "marcotermine33"
+  },
   "plugins": [
     {
       "name": "poe2-sapere",
