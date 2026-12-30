@@ -12,7 +12,7 @@ Regole per il Claude che cura questo repository. Lavora sulle segnalazioni (issu
 
 ## Per ogni novità
 
-1. **Capire il fatto.** Una cosa sola, sul gioco. Se è lo stato di un personaggio, non entra.
+1. **Capire il fatto.** Deve essere sul gioco. Se è lo stato di un personaggio, non entra. Se una segnalazione contiene molti fatti, dividerli e trattarli uno per uno: quelli chiari entrano subito, quelli dubbi si elencano nella risposta e la segnalazione resta aperta con `da-decidere`.
 2. **Cercare doppioni** in tutti i file. Se c'è già, migliorare la riga esistente.
 3. **Verificare** su poe2db, sulla guida citata o su poe.ninja. Se non si può, scriverlo: "segnalato da un amico, non verificato".
 4. **Metterlo nel posto giusto:**
