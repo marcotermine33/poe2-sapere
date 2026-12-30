@@ -1,0 +1,11 @@
+{
+  "name": "poe2-amici",
+  "owner": { "name": "marcotermine33" },
+  "plugins": [
+    {
+      "name": "poe2-sapere",
+      "source": "./plugins/poe2-sapere",
+      "description": "Sapere condiviso su Path of Exile 2: build, crafting, mercato, trappole"
+    }
+  ]
+}
