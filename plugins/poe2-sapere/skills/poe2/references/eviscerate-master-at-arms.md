@@ -33,7 +33,8 @@ Guide:
 4. Opiloti's Soul Core of Assault in UNA Greentusk: 50% di una carica in più.
 5. Jewel nell'albero, a partire da Heart of the Well: vedi sotto.
 
-## Jewel nell'albero (trade e poe.ninja, 31/12/2026; guadagno non ancora misurato in gioco)
+## Jewel nell'albero (trade e poe.ninja, 31/12/2026)
+- **Provato in gioco (DPS mostrato in G):** Heart of the Well con 27% di danno extra dà +11% rispetto al posto vuoto; un buon Ruby circa +6%. Cambiare un Ruby con Heart of the Well vale quindi solo +4%: prima riempire i posti vuoti.
 - **Prima Heart of the Well** (unico, uno solo per personaggio; lo consiglia la guida di FGKorbyn21): cercare due righe "Gain % of Damage as Extra". Somma 22% = 2 Divine, 26% = 3-4, 27% = 4-6; con Attack Speed 5-6.
 - **Poi un Ruby** con Global Physical, Melee, Sword o Attack Damage (somma 21-23%) + Critical Damage Bonus 14-16%: da 2 Chaos. Con in più "Gain 1 Rage on Melee Hit": da 12 Chaos.
 - **Poco guadagno per il prezzo (stima):** Ruby con "increased Effect of Prefixes" (somma 28-35%), 5-15 Divine. Con anche 3-4% Attack Speed partono da 125 Divine.
